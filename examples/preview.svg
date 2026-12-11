@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1950" height="2200" font-family="sans-serif">
+<g transform="translate(10,10)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">1. Title Slide</text>
+<rect x="54" y="168" width="612" height="116" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="58" y="182" font-size="10" fill="#262626">光催化降解有机污染物的机理研究</text>
+<rect x="108" y="306" width="504" height="138" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="112" y="320" font-size="10" fill="#262626">张三 · 北京化工大学化学工程学院 · 2026 年 12 月</text>
+</g>
+<g transform="translate(980,10)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">2. Title and Content</text>
+<rect x="36" y="22" width="648" height="90" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="36" font-size="10" fill="#262626">研究背景与问题</text>
+<rect x="36" y="115" width="648" height="385" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="129" font-size="10" fill="#262626">有机染料废水排放量大、色度高，传统生化法难以彻底矿化 / 光催化可在常温常压下产生羟基自由基，降解效率高 / 核心问题：可见光响应弱、光生载</text>
+<rect x="626" y="509" width="58" height="22" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="630" y="523" font-size="10" fill="#262626">2</text>
+</g>
+<g transform="translate(10,560)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">3. Title and Content</text>
+<rect x="36" y="22" width="648" height="90" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="36" font-size="10" fill="#262626">实验方法</text>
+<rect x="36" y="115" width="648" height="385" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="129" font-size="10" fill="#262626">催化剂制备：采用水热法合成 BiVO4/g-C3N4 异质结，分别称取前驱体溶于去离子水，180 °C 水热反应 12 h，洗涤干燥后研磨过</text>
+<rect x="626" y="509" width="58" height="22" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="630" y="523" font-size="10" fill="#262626">3</text>
+</g>
+<g transform="translate(980,560)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">4. Title and Content</text>
+<rect x="36" y="22" width="648" height="90" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="36" font-size="10" fill="#262626">实验方法（续）</text>
+<rect x="36" y="115" width="648" height="385" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="129" font-size="10" fill="#262626">pH 影响：在 pH 3、5、7、9、11 五个条件下重复降解实验，用稀盐酸与氢氧化钠调节，记录初始与终了 pH 以评估适用范围 / 离子干</text>
+<rect x="626" y="509" width="58" height="22" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="630" y="523" font-size="10" fill="#262626">4</text>
+</g>
+<g transform="translate(10,1110)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">5. Title and Content</text>
+<rect x="36" y="22" width="648" height="90" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="36" font-size="10" fill="#262626">降解性能结果</text>
+<rect x="36" y="115" width="337" height="385" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="129" font-size="10" fill="#262626">异质结 120 min 降解率达 96.2%，为纯 BiVO4 的 2.3 倍（图 2） / 一级动力学常数 k = 0.0271 min⁻</text>
+<rect x="395" y="115" width="289" height="217" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="399" y="129" font-size="10" fill="#262626">[chart: 降解率 (%)]</text>
+<rect x="395" y="477" width="289" height="23" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="399" y="491" font-size="10" fill="#262626">图 2 不同催化剂对亚甲基蓝的降解率</text>
+<rect x="626" y="509" width="58" height="22" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="630" y="523" font-size="10" fill="#262626">5</text>
+</g>
+<g transform="translate(980,1110)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">6. Title and Content</text>
+<rect x="36" y="22" width="648" height="90" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="36" font-size="10" fill="#262626">表征结果汇总</text>
+<rect x="36" y="115" width="337" height="385" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="129" font-size="10" fill="#262626">带隙由 2.42 eV 收窄至 2.18 eV，可见光吸收增强</text>
+<rect x="395" y="115" width="289" height="121" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="399" y="129" font-size="10" fill="#262626">[table 4x3]</text>
+<rect x="626" y="509" width="58" height="22" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="630" y="523" font-size="10" fill="#262626">6</text>
+</g>
+<g transform="translate(10,1660)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">7. Title and Content</text>
+<rect x="36" y="22" width="648" height="90" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="36" font-size="10" fill="#262626">机理示意</text>
+<rect x="36" y="115" width="337" height="385" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="129" font-size="10" fill="#262626">Z 型异质结保留强氧化还原电位（图 1）</text>
+<rect x="395" y="115" width="289" height="193" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="399" y="129" font-size="10" fill="#262626">[picture]</text>
+<rect x="395" y="477" width="289" height="23" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="399" y="491" font-size="10" fill="#262626">图 1 Z 型异质结电荷转移机理示意图</text>
+<rect x="626" y="509" width="58" height="22" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="630" y="523" font-size="10" fill="#262626">7</text>
+</g>
+<g transform="translate(980,1660)">
+<rect width="960" height="540" fill="white" stroke="#1F3864" stroke-width="2"/>
+<text x="6" y="16" font-size="11" fill="#595959">8. Title and Content</text>
+<rect x="36" y="22" width="648" height="90" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="36" font-size="10" fill="#262626">结论与展望</text>
+<rect x="36" y="115" width="648" height="385" fill="#DCE6F1" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="40" y="129" font-size="10" fill="#262626">异质结构建显著提升可见光降解效率与稳定性 / 主要活性物种为超氧自由基与空穴 / 后续：拓展至实际废水体系与连续流反应器验证 / 局限：长期</text>
+<rect x="626" y="509" width="58" height="22" fill="#F2F2F2" stroke="#2E75B6" stroke-dasharray="3 2"/>
+<text x="630" y="523" font-size="10" fill="#262626">8</text>
+</g>
+</svg>

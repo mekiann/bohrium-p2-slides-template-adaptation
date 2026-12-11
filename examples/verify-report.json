@@ -1,0 +1,20 @@
+{
+  "source": "/tmp/demo/source.pptx",
+  "adapted": "/tmp/demo/adapted.pptx",
+  "verdict": "PASS",
+  "titles_checked": 7,
+  "body_paragraphs_checked": 24,
+  "notes_checked": 7,
+  "charts_checked": 1,
+  "tables_checked": 1,
+  "pictures": [
+    1,
+    1
+  ],
+  "figure_refs_cited": [
+    "1",
+    "2"
+  ],
+  "figure_refs_unresolved": [],
+  "missing": []
+}

@@ -1,0 +1,63 @@
+{
+  "spec_version": 1,
+  "slide_width_in": 13.333,
+  "slide_height_in": 7.5,
+  "margins_in": {
+    "left": 0.6,
+    "right": 0.6,
+    "top": 0.45,
+    "bottom": 0.55
+  },
+  "fonts": {
+    "latin": "Calibri",
+    "east_asian": "Microsoft YaHei",
+    "fallback": [
+      "Arial",
+      "PingFang SC",
+      "sans-serif"
+    ]
+  },
+  "type_scale_pt": {
+    "title": 32,
+    "subtitle": 20,
+    "section": 36,
+    "body": [
+      20,
+      18,
+      16,
+      14
+    ],
+    "caption": 12,
+    "footer": 10,
+    "floor": 14,
+    "title_floor": 24
+  },
+  "colors": {
+    "primary": "1F3864",
+    "accent": "2E75B6",
+    "text": "262626",
+    "muted": "595959",
+    "background": "FFFFFF",
+    "on_primary": "FFFFFF"
+  },
+  "footer": {
+    "show_page_number": true,
+    "text": "",
+    "show_on_title_slide": false
+  },
+  "chart": {
+    "preserve_aspect": true,
+    "min_height_in": 2.2,
+    "caption_below": true
+  },
+  "overflow": {
+    "strategy": [
+      "shrink_to_floor",
+      "split_slide"
+    ],
+    "safety_factor": 1.04
+  },
+  "assumptions": [
+    "built-in default spec; no template file supplied"
+  ]
+}

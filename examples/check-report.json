@@ -1,0 +1,87 @@
+{
+  "file": "/tmp/demo/adapted.pptx",
+  "slides": 8,
+  "slide_size_in": [
+    13.333,
+    7.5
+  ],
+  "verdict": "PASS",
+  "issues": [],
+  "warnings": [
+    "slide 4: no speaker notes",
+    "title vertical position varies across deck (stdev 0.671in; title/section slides legitimately differ)"
+  ],
+  "title_consistency": {
+    "title_top_stdev_in": 0.671,
+    "title_left_stdev_in": 0.083
+  },
+  "text_contrast_ratio": 15.13,
+  "per_slide": [
+    {
+      "slide": 1,
+      "layout": "Title Slide",
+      "title": "光催化降解有机污染物的机理研究",
+      "issues": [],
+      "warnings": [],
+      "notes_chars": 15
+    },
+    {
+      "slide": 2,
+      "layout": "Title and Content",
+      "title": "研究背景与问题",
+      "issues": [],
+      "warnings": [],
+      "notes_chars": 25
+    },
+    {
+      "slide": 3,
+      "layout": "Title and Content",
+      "title": "实验方法",
+      "issues": [],
+      "warnings": [],
+      "notes_chars": 22
+    },
+    {
+      "slide": 4,
+      "layout": "Title and Content",
+      "title": "实验方法（续）",
+      "issues": [],
+      "warnings": [
+        "no speaker notes"
+      ],
+      "notes_chars": 0
+    },
+    {
+      "slide": 5,
+      "layout": "Title and Content",
+      "title": "降解性能结果",
+      "issues": [],
+      "warnings": [],
+      "notes_chars": 25
+    },
+    {
+      "slide": 6,
+      "layout": "Title and Content",
+      "title": "表征结果汇总",
+      "issues": [],
+      "warnings": [],
+      "notes_chars": 12
+    },
+    {
+      "slide": 7,
+      "layout": "Title and Content",
+      "title": "机理示意",
+      "issues": [],
+      "warnings": [],
+      "notes_chars": 9
+    },
+    {
+      "slide": 8,
+      "layout": "Title and Content",
+      "title": "结论与展望",
+      "issues": [],
+      "warnings": [],
+      "notes_chars": 19
+    }
+  ]
+}

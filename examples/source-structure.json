@@ -1,0 +1,1464 @@
+{
+  "file": "/tmp/demo/source.pptx",
+  "slide_width_in": 10.0,
+  "slide_height_in": 7.5,
+  "aspect": 1.3333,
+  "slide_count": 7,
+  "masters": [
+    {
+      "width_in": 10.0,
+      "height_in": 7.5,
+      "layouts": [
+        {
+          "name": "Title Slide",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "CENTER_TITLE (3)",
+              "left_in": 0.75,
+              "top_in": 2.33,
+              "width_in": 8.5,
+              "height_in": 1.608
+            },
+            {
+              "name": "Subtitle 2",
+              "idx": 1,
+              "type": "SUBTITLE (4)",
+              "left_in": 1.5,
+              "top_in": 4.25,
+              "width_in": 7.0,
+              "height_in": 1.917
+            },
+            {
+              "name": "Date Placeholder 3",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 4",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 5",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Title and Content",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 0.5,
+              "top_in": 0.3,
+              "width_in": 9.0,
+              "height_in": 1.25
+            },
+            {
+              "name": "Content Placeholder 2",
+              "idx": 1,
+              "type": "OBJECT (7)",
+              "left_in": 0.5,
+              "top_in": 1.75,
+              "width_in": 9.0,
+              "height_in": 4.95
+            },
+            {
+              "name": "Date Placeholder 3",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 4",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 5",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Section Header",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 0.79,
+              "top_in": 4.819,
+              "width_in": 8.5,
+              "height_in": 1.49
+            },
+            {
+              "name": "Text Placeholder 2",
+              "idx": 1,
+              "type": "BODY (2)",
+              "left_in": 0.79,
+              "top_in": 3.179,
+              "width_in": 8.5,
+              "height_in": 1.641
+            },
+            {
+              "name": "Date Placeholder 3",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 4",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 5",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Two Content",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 0.5,
+              "top_in": 0.3,
+              "width_in": 9.0,
+              "height_in": 1.25
+            },
+            {
+              "name": "Content Placeholder 2",
+              "idx": 1,
+              "type": "OBJECT (7)",
+              "left_in": 0.5,
+              "top_in": 1.75,
+              "width_in": 4.417,
+              "height_in": 4.95
+            },
+            {
+              "name": "Content Placeholder 3",
+              "idx": 2,
+              "type": "OBJECT (7)",
+              "left_in": 5.083,
+              "top_in": 1.75,
+              "width_in": 4.417,
+              "height_in": 4.95
+            },
+            {
+              "name": "Date Placeholder 4",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 5",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 6",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Comparison",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 0.5,
+              "top_in": 0.3,
+              "width_in": 9.0,
+              "height_in": 1.25
+            },
+            {
+              "name": "Text Placeholder 2",
+              "idx": 1,
+              "type": "BODY (2)",
+              "left_in": 0.5,
+              "top_in": 1.679,
+              "width_in": 4.418,
+              "height_in": 0.7
+            },
+            {
+              "name": "Content Placeholder 3",
+              "idx": 2,
+              "type": "OBJECT (7)",
+              "left_in": 0.5,
+              "top_in": 2.378,
+              "width_in": 4.418,
+              "height_in": 4.321
+            },
+            {
+              "name": "Text Placeholder 4",
+              "idx": 3,
+              "type": "BODY (2)",
+              "left_in": 5.08,
+              "top_in": 1.679,
+              "width_in": 4.42,
+              "height_in": 0.7
+            },
+            {
+              "name": "Content Placeholder 5",
+              "idx": 4,
+              "type": "OBJECT (7)",
+              "left_in": 5.08,
+              "top_in": 2.378,
+              "width_in": 4.42,
+              "height_in": 4.321
+            },
+            {
+              "name": "Date Placeholder 6",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 7",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 8",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Title Only",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 0.5,
+              "top_in": 0.3,
+              "width_in": 9.0,
+              "height_in": 1.25
+            },
+            {
+              "name": "Date Placeholder 2",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 3",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 4",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Blank",
+          "placeholders": [
+            {
+              "name": "Date Placeholder 1",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 2",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 3",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Content with Caption",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 0.5,
+              "top_in": 0.299,
+              "width_in": 3.29,
+              "height_in": 1.271
+            },
+            {
+              "name": "Content Placeholder 2",
+              "idx": 1,
+              "type": "OBJECT (7)",
+              "left_in": 3.91,
+              "top_in": 0.299,
+              "width_in": 5.59,
+              "height_in": 6.401
+            },
+            {
+              "name": "Text Placeholder 3",
+              "idx": 2,
+              "type": "BODY (2)",
+              "left_in": 0.5,
+              "top_in": 1.569,
+              "width_in": 3.29,
+              "height_in": 5.13
+            },
+            {
+              "name": "Date Placeholder 4",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 5",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 6",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Picture with Caption",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 1.96,
+              "top_in": 5.25,
+              "width_in": 6.0,
+              "height_in": 0.62
+            },
+            {
+              "name": "Picture Placeholder 2",
+              "idx": 1,
+              "type": "PICTURE (18)",
+              "left_in": 1.96,
+              "top_in": 0.67,
+              "width_in": 6.0,
+              "height_in": 4.5
+            },
+            {
+              "name": "Text Placeholder 3",
+              "idx": 2,
+              "type": "BODY (2)",
+              "left_in": 1.96,
+              "top_in": 5.87,
+              "width_in": 6.0,
+              "height_in": 0.88
+            },
+            {
+              "name": "Date Placeholder 4",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 5",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 6",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Title and Vertical Text",
+          "placeholders": [
+            {
+              "name": "Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 0.5,
+              "top_in": 0.3,
+              "width_in": 9.0,
+              "height_in": 1.25
+            },
+            {
+              "name": "Vertical Text Placeholder 2",
+              "idx": 1,
+              "type": "BODY (2)",
+              "left_in": 0.5,
+              "top_in": 1.75,
+              "width_in": 9.0,
+              "height_in": 4.95
+            },
+            {
+              "name": "Date Placeholder 3",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 4",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 5",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        },
+        {
+          "name": "Vertical Title and Text",
+          "placeholders": [
+            {
+              "name": "Vertical Title 1",
+              "idx": 0,
+              "type": "TITLE (1)",
+              "left_in": 7.25,
+              "top_in": 0.3,
+              "width_in": 2.25,
+              "height_in": 6.399
+            },
+            {
+              "name": "Vertical Text Placeholder 2",
+              "idx": 1,
+              "type": "BODY (2)",
+              "left_in": 0.5,
+              "top_in": 0.3,
+              "width_in": 6.583,
+              "height_in": 6.399
+            },
+            {
+              "name": "Date Placeholder 3",
+              "idx": 10,
+              "type": "DATE (16)",
+              "left_in": 0.5,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            },
+            {
+              "name": "Footer Placeholder 4",
+              "idx": 11,
+              "type": "FOOTER (15)",
+              "left_in": 3.417,
+              "top_in": 6.951,
+              "width_in": 3.167,
+              "height_in": 0.399
+            },
+            {
+              "name": "Slide Number Placeholder 5",
+              "idx": 12,
+              "type": "SLIDE_NUMBER (13)",
+              "left_in": 7.167,
+              "top_in": 6.951,
+              "width_in": 2.333,
+              "height_in": 0.399
+            }
+          ]
+        }
+      ],
+      "background_shapes": 5
+    }
+  ],
+  "fonts_used": {
+    "SimSun": 24
+  },
+  "colors_used": {},
+  "slides": [
+    {
+      "index": 1,
+      "layout": "Title Slide",
+      "title": "光催化降解有机污染物的机理研究",
+      "shapes": [
+        {
+          "name": "Title 1",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "CENTER_TITLE (3)",
+          "left_in": 0.75,
+          "top_in": 2.33,
+          "width_in": 8.5,
+          "height_in": 1.608,
+          "placeholder_idx": 0,
+          "paragraphs": [
+            {
+              "text": "光催化降解有机污染物的机理研究",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "光催化降解有机污染物的机理研究",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "光催化降解有机污染物的机理研究"
+        },
+        {
+          "name": "Subtitle 2",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "SUBTITLE (4)",
+          "left_in": 1.5,
+          "top_in": 4.25,
+          "width_in": 7.0,
+          "height_in": 1.917,
+          "placeholder_idx": 1,
+          "paragraphs": [
+            {
+              "text": "张三 · 北京化工大学化学工程学院 · 2026 年 12 月",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "张三 · 北京化工大学化学工程学院 · 2026 年 12 月",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "张三 · 北京化工大学化学工程学院 · 2026 年 12 月"
+        }
+      ],
+      "notes": "开场：介绍研究背景与汇报结构。"
+    },
+    {
+      "index": 2,
+      "layout": "Title and Content",
+      "title": "研究背景与问题",
+      "shapes": [
+        {
+          "name": "Title 1",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "TITLE (1)",
+          "left_in": 0.5,
+          "top_in": 0.3,
+          "width_in": 9.0,
+          "height_in": 1.25,
+          "placeholder_idx": 0,
+          "paragraphs": [
+            {
+              "text": "研究背景与问题",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "研究背景与问题",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "研究背景与问题"
+        },
+        {
+          "name": "Content Placeholder 2",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "OBJECT (7)",
+          "left_in": 0.5,
+          "top_in": 1.75,
+          "width_in": 9.0,
+          "height_in": 4.95,
+          "placeholder_idx": 1,
+          "paragraphs": [
+            {
+              "text": "有机染料废水排放量大、色度高，传统生化法难以彻底矿化",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "有机染料废水排放量大、色度高，传统生化法难以彻底矿化",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "光催化可在常温常压下产生羟基自由基，降解效率高",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "光催化可在常温常压下产生羟基自由基，降解效率高",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "核心问题：可见光响应弱、光生载流子复合快（图 1）",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "核心问题：可见光响应弱、光生载流子复合快（图 1）",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "本研究目标：构建异质结提升电荷分离效率",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "本研究目标：构建异质结提升电荷分离效率",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "有机染料废水排放量大、色度高，传统生化法难以彻底矿化\n光催化可在常温常压下产生羟基自由基，降解效率高\n核心问题：可见光响应弱、光生载流子复合快（图 1）\n本研究目标：构建异质结提升电荷分离效率"
+        }
+      ],
+      "notes": "对应论文引言第 1–2 段；图 1 为机理示意图。"
+    },
+    {
+      "index": 3,
+      "layout": "Title and Content",
+      "title": "实验方法",
+      "shapes": [
+        {
+          "name": "Title 1",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "TITLE (1)",
+          "left_in": 0.5,
+          "top_in": 0.3,
+          "width_in": 9.0,
+          "height_in": 1.25,
+          "placeholder_idx": 0,
+          "paragraphs": [
+            {
+              "text": "实验方法",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "实验方法",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "实验方法"
+        },
+        {
+          "name": "Content Placeholder 2",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "OBJECT (7)",
+          "left_in": 0.5,
+          "top_in": 1.75,
+          "width_in": 9.0,
+          "height_in": 4.95,
+          "placeholder_idx": 1,
+          "paragraphs": [
+            {
+              "text": "催化剂制备：采用水热法合成 BiVO4/g-C3N4 异质结，分别称取前驱体溶于去离子水，180 °C 水热反应 12 h，洗涤干燥后研磨过筛",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "催化剂制备：采用水热法合成 BiVO4/g-C3N4 异质结，分别称取前驱体溶于去离子水，180 °C 水热反应 12 h，洗涤干燥后研磨过筛",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "表征手段：XRD 确定物相，SEM/TEM 观察形貌，XPS 分析表面元素价态，UV-Vis DRS 测定带隙，PL 与光电流测试载流子分离",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "表征手段：XRD 确定物相，SEM/TEM 观察形貌，XPS 分析表面元素价态，UV-Vis DRS 测定带隙，PL 与光电流测试载流子分离",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "降解实验：50 mg 催化剂分散于 100 mL 10 mg/L 亚甲基蓝溶液，暗吸附 30 min 达平衡后开启 300 W 氙灯（λ > 420 nm）",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "降解实验：50 mg 催化剂分散于 100 mL 10 mg/L 亚甲基蓝溶液，暗吸附 30 min 达平衡后开启 300 W 氙灯（λ > 420 nm）",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "取样分析：每 20 min 取样 3 mL，离心后用紫外可见分光光度计在 664 nm 处测吸光度，计算降解率与一级动力学常数",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "取样分析：每 20 min 取样 3 mL，离心后用紫外可见分光光度计在 664 nm 处测吸光度，计算降解率与一级动力学常数",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "对照实验：单独 BiVO4、单独 g-C3N4、物理混合样与空白光照四组平行，每组重复三次取平均值并报告标准差",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "对照实验：单独 BiVO4、单独 g-C3N4、物理混合样与空白光照四组平行，每组重复三次取平均值并报告标准差",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "稳定性测试：循环使用五次，每次回收后洗涤干燥称重，比较降解率变化并复测 XRD 以确认结构稳定性",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "稳定性测试：循环使用五次，每次回收后洗涤干燥称重，比较降解率变化并复测 XRD 以确认结构稳定性",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "自由基捕获：分别加入异丙醇、草酸铵与对苯醌作为羟基自由基、空穴与超氧自由基的捕获剂，判断主要活性物种",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "自由基捕获：分别加入异丙醇、草酸铵与对苯醌作为羟基自由基、空穴与超氧自由基的捕获剂，判断主要活性物种",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "数据处理：动力学拟合采用 ln(C0/C) = kt，报告 R²；显著性检验采用单因素方差分析，p < 0.05 视为显著",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "数据处理：动力学拟合采用 ln(C0/C) = kt，报告 R²；显著性检验采用单因素方差分析，p < 0.05 视为显著",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "溶液配制：亚甲基蓝母液浓度 100 mg/L，避光保存于棕色瓶，使用前稀释至工作浓度并用标准曲线校准吸光度与浓度的线性关系",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "溶液配制：亚甲基蓝母液浓度 100 mg/L，避光保存于棕色瓶，使用前稀释至工作浓度并用标准曲线校准吸光度与浓度的线性关系",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "pH 影响：在 pH 3、5、7、9、11 五个条件下重复降解实验，用稀盐酸与氢氧化钠调节，记录初始与终了 pH 以评估适用范围",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "pH 影响：在 pH 3、5、7、9、11 五个条件下重复降解实验，用稀盐酸与氢氧化钠调节，记录初始与终了 pH 以评估适用范围",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "离子干扰：分别加入氯离子、硫酸根、碳酸根与腐殖酸，模拟实际废水基质，考察共存物质对降解速率的抑制或促进作用",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "离子干扰：分别加入氯离子、硫酸根、碳酸根与腐殖酸，模拟实际废水基质，考察共存物质对降解速率的抑制或促进作用",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "矿化程度：除脱色率外同步测定总有机碳 TOC，区分染料发色团破坏与彻底矿化，避免仅凭颜色消失高估处理效果",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "矿化程度：除脱色率外同步测定总有机碳 TOC，区分染料发色团破坏与彻底矿化，避免仅凭颜色消失高估处理效果",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "催化剂制备：采用水热法合成 BiVO4/g-C3N4 异质结，分别称取前驱体溶于去离子水，180 °C 水热反应 12 h，洗涤干燥后研磨过筛\n表征手段：XRD 确定物相，SEM/TEM 观察形貌，XPS 分析表面元素价态，UV-Vis DRS 测定带隙，PL 与光电流测试载流子分离\n降解实验：50 mg 催化剂分散于 100 mL 10 mg/L 亚甲基蓝溶液，暗吸附 30 min 达平衡后开启 300 W 氙灯（λ > 420 nm）\n取样分析：每 20 min 取样 3 mL，离心后用紫外可见分光光度计在 664 nm 处测吸光度，计算降解率与一级动力学常数\n对照实验：单独 BiVO4、单独 g-C3N4、物理混合样与空白光照四组平行，每组重复三次取平均值并报告标准差\n稳定性测试：循环使用五次，每次回收后洗涤干燥称重，比较降解率变化并复测 XRD 以确认结构稳定性\n自由基捕获：分别加入异丙醇、草酸铵与对苯醌作为羟基自由基、空穴与超氧自由基的捕获剂，判断主要活性物种\n数据处理：动力学拟合采用 ln(C0/C) = kt，报告 R²；显著性检验采用单因素方差分析，p < 0.05 视为显著\n溶液配制：亚甲基蓝母液浓度 100 mg/L，避光保存于棕色瓶，使用前稀释至工作浓度并用标准曲线校准吸光度与浓度的线性关系\npH 影响：在 pH 3、5、7、9、11 五个条件下重复降解实验，用稀盐酸与氢氧化钠调节，记录初始与终了 pH 以评估适用范围\n离子干扰：分别加入氯离子、硫酸根、碳酸根与腐殖酸，模拟实际废水基质，考察共存物质对降解速率的抑制或促进作用\n矿化程度：除脱色率外同步测定总有机碳 TOC，区分染料发色团破坏与彻底矿化，避免仅凭颜色消失高估处理效果"
+        }
+      ],
+      "notes": "方法细节对应论文第 2 节；强调对照组设计。"
+    },
+    {
+      "index": 4,
+      "layout": "Title and Content",
+      "title": "降解性能结果",
+      "shapes": [
+        {
+          "name": "Title 1",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "TITLE (1)",
+          "left_in": 0.5,
+          "top_in": 0.3,
+          "width_in": 9.0,
+          "height_in": 1.25,
+          "placeholder_idx": 0,
+          "paragraphs": [
+            {
+              "text": "降解性能结果",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "降解性能结果",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "降解性能结果"
+        },
+        {
+          "name": "Content Placeholder 2",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "OBJECT (7)",
+          "left_in": 0.5,
+          "top_in": 1.75,
+          "width_in": 9.0,
+          "height_in": 4.95,
+          "placeholder_idx": 1,
+          "paragraphs": [
+            {
+              "text": "异质结 120 min 降解率达 96.2%，为纯 BiVO4 的 2.3 倍（图 2）",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "异质结 120 min 降解率达 96.2%，为纯 BiVO4 的 2.3 倍（图 2）",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "一级动力学常数 k = 0.0271 min⁻¹，R² = 0.993",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "一级动力学常数 k = 0.0271 min⁻¹，R² = 0.993",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "异质结 120 min 降解率达 96.2%，为纯 BiVO4 的 2.3 倍（图 2）\n一级动力学常数 k = 0.0271 min⁻¹，R² = 0.993"
+        },
+        {
+          "name": "Chart 3",
+          "shape_type": "CHART (3)",
+          "is_placeholder": false,
+          "placeholder_type": null,
+          "left_in": 5.2,
+          "top_in": 2.2,
+          "width_in": 4.4,
+          "height_in": 3.3,
+          "chart": {
+            "chart_type": "COLUMN_CLUSTERED (51)",
+            "series": [
+              {
+                "name": "降解率 (%)",
+                "values": [
+                  41.5,
+                  55.8,
+                  63.4,
+                  96.2
+                ]
+              }
+            ],
+            "categories": [
+              "BiVO4",
+              "g-C3N4",
+              "物理混合",
+              "异质结"
+            ]
+          }
+        },
+        {
+          "name": "TextBox 4",
+          "shape_type": "TEXT_BOX (17)",
+          "is_placeholder": false,
+          "placeholder_type": null,
+          "left_in": 5.2,
+          "top_in": 5.6,
+          "width_in": 4.4,
+          "height_in": 0.4,
+          "paragraphs": [
+            {
+              "text": "图 2 不同催化剂对亚甲基蓝的降解率",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "图 2 不同催化剂对亚甲基蓝的降解率",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "图 2 不同催化剂对亚甲基蓝的降解率"
+        }
+      ],
+      "notes": "数据来自论文表 2 与图 2；注意报告误差棒含义。"
+    },
+    {
+      "index": 5,
+      "layout": "Title and Content",
+      "title": "表征结果汇总",
+      "shapes": [
+        {
+          "name": "Title 1",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "TITLE (1)",
+          "left_in": 0.5,
+          "top_in": 0.3,
+          "width_in": 9.0,
+          "height_in": 1.25,
+          "placeholder_idx": 0,
+          "paragraphs": [
+            {
+              "text": "表征结果汇总",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "表征结果汇总",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "表征结果汇总"
+        },
+        {
+          "name": "Content Placeholder 2",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "OBJECT (7)",
+          "left_in": 0.5,
+          "top_in": 1.75,
+          "width_in": 9.0,
+          "height_in": 4.95,
+          "placeholder_idx": 1,
+          "paragraphs": [
+            {
+              "text": "带隙由 2.42 eV 收窄至 2.18 eV，可见光吸收增强",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "带隙由 2.42 eV 收窄至 2.18 eV，可见光吸收增强",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "带隙由 2.42 eV 收窄至 2.18 eV，可见光吸收增强"
+        },
+        {
+          "name": "Table 3",
+          "shape_type": "TABLE (19)",
+          "is_placeholder": false,
+          "placeholder_type": null,
+          "left_in": 1.0,
+          "top_in": 2.6,
+          "width_in": 7.0,
+          "height_in": 1.8,
+          "table": [
+            [
+              "样品",
+              "带隙 (eV)",
+              "比表面积 (m²/g)"
+            ],
+            [
+              "BiVO4",
+              "2.42",
+              "12.6"
+            ],
+            [
+              "g-C3N4",
+              "2.70",
+              "68.3"
+            ],
+            [
+              "异质结",
+              "2.18",
+              "45.9"
+            ]
+          ]
+        }
+      ],
+      "notes": "表格数据对应论文表 1。"
+    },
+    {
+      "index": 6,
+      "layout": "Title and Content",
+      "title": "机理示意",
+      "shapes": [
+        {
+          "name": "Title 1",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "TITLE (1)",
+          "left_in": 0.5,
+          "top_in": 0.3,
+          "width_in": 9.0,
+          "height_in": 1.25,
+          "placeholder_idx": 0,
+          "paragraphs": [
+            {
+              "text": "机理示意",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "机理示意",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "机理示意"
+        },
+        {
+          "name": "Content Placeholder 2",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "OBJECT (7)",
+          "left_in": 0.5,
+          "top_in": 1.75,
+          "width_in": 9.0,
+          "height_in": 4.95,
+          "placeholder_idx": 1,
+          "paragraphs": [
+            {
+              "text": "Z 型异质结保留强氧化还原电位（图 1）",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "Z 型异质结保留强氧化还原电位（图 1）",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "Z 型异质结保留强氧化还原电位（图 1）"
+        },
+        {
+          "name": "Picture 3",
+          "shape_type": "PICTURE (13)",
+          "is_placeholder": false,
+          "placeholder_type": null,
+          "left_in": 5.5,
+          "top_in": 2.0,
+          "width_in": 3.6,
+          "height_in": 2.4,
+          "image": {
+            "ext": "png",
+            "size_bytes": 68,
+            "aspect": 1.5
+          }
+        },
+        {
+          "name": "TextBox 4",
+          "shape_type": "TEXT_BOX (17)",
+          "is_placeholder": false,
+          "placeholder_type": null,
+          "left_in": 5.5,
+          "top_in": 4.5,
+          "width_in": 3.6,
+          "height_in": 0.4,
+          "paragraphs": [
+            {
+              "text": "图 1 Z 型异质结电荷转移机理示意图",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "图 1 Z 型异质结电荷转移机理示意图",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "图 1 Z 型异质结电荷转移机理示意图"
+        }
+      ],
+      "notes": "讲解电荷转移路径。"
+    },
+    {
+      "index": 7,
+      "layout": "Title and Content",
+      "title": "结论与展望",
+      "shapes": [
+        {
+          "name": "Title 1",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "TITLE (1)",
+          "left_in": 0.5,
+          "top_in": 0.3,
+          "width_in": 9.0,
+          "height_in": 1.25,
+          "placeholder_idx": 0,
+          "paragraphs": [
+            {
+              "text": "结论与展望",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "结论与展望",
+                  "font": null,
+                  "size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "结论与展望"
+        },
+        {
+          "name": "Content Placeholder 2",
+          "shape_type": "PLACEHOLDER (14)",
+          "is_placeholder": true,
+          "placeholder_type": "OBJECT (7)",
+          "left_in": 0.5,
+          "top_in": 1.75,
+          "width_in": 9.0,
+          "height_in": 4.95,
+          "placeholder_idx": 1,
+          "paragraphs": [
+            {
+              "text": "异质结构建显著提升可见光降解效率与稳定性",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "异质结构建显著提升可见光降解效率与稳定性",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "主要活性物种为超氧自由基与空穴",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "主要活性物种为超氧自由基与空穴",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "后续：拓展至实际废水体系与连续流反应器验证",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "后续：拓展至实际废水体系与连续流反应器验证",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            },
+            {
+              "text": "局限：长期运行中催化剂回收损失尚未定量",
+              "level": 0,
+              "alignment": null,
+              "runs": [
+                {
+                  "text": "局限：长期运行中催化剂回收损失尚未定量",
+                  "font": "SimSun",
+                  "size_pt": 14.0,
+                  "bold": null,
+                  "italic": null,
+                  "color": null
+                }
+              ]
+            }
+          ],
+          "text": "异质结构建显著提升可见光降解效率与稳定性\n主要活性物种为超氧自由基与空穴\n后续：拓展至实际废水体系与连续流反应器验证\n局限：长期运行中催化剂回收损失尚未定量"
+        }
+      ],
+      "notes": "结论对应论文第 4 节；主动说明局限。"
+    }
+  ]
+}

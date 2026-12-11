@@ -1,0 +1,169 @@
+{
+  "case_id": "demo-case",
+  "status": "complete",
+  "task": "academic presentation template and layout adaptation",
+  "outputs": [
+    "adapt-report.json",
+    "adapted-structure.json",
+    "adapted.pptx",
+    "check-report.json",
+    "content-map.json",
+    "preview.html",
+    "preview.svg",
+    "source-structure.json",
+    "source.pptx",
+    "template-spec.json",
+    "template.pptx",
+    "verify-report.json"
+  ],
+  "editable_deck": "adapted.pptx",
+  "evidence_map": [
+    {
+      "source_slide": 1,
+      "target_slides": [
+        1
+      ],
+      "title": "光催化降解有机污染物的机理研究",
+      "evidence_locator": null,
+      "captions": []
+    },
+    {
+      "source_slide": 2,
+      "target_slides": [
+        2
+      ],
+      "title": "研究背景与问题",
+      "evidence_locator": null,
+      "captions": []
+    },
+    {
+      "source_slide": 3,
+      "target_slides": [
+        3,
+        4
+      ],
+      "title": "实验方法",
+      "evidence_locator": null,
+      "captions": []
+    },
+    {
+      "source_slide": 4,
+      "target_slides": [
+        5
+      ],
+      "title": "降解性能结果",
+      "evidence_locator": null,
+      "captions": [
+        "图 2 不同催化剂对亚甲基蓝的降解率"
+      ]
+    },
+    {
+      "source_slide": 5,
+      "target_slides": [
+        6
+      ],
+      "title": "表征结果汇总",
+      "evidence_locator": null,
+      "captions": []
+    },
+    {
+      "source_slide": 6,
+      "target_slides": [
+        7
+      ],
+      "title": "机理示意",
+      "evidence_locator": null,
+      "captions": [
+        "图 1 Z 型异质结电荷转移机理示意图"
+      ]
+    },
+    {
+      "source_slide": 7,
+      "target_slides": [
+        8
+      ],
+      "title": "结论与展望",
+      "evidence_locator": null,
+      "captions": []
+    }
+  ],
+  "render_record": {
+    "inheritance": "target template master/theme/layouts inherited",
+    "template": "/tmp/demo/template.pptx",
+    "spec_summary": {
+      "slide_width_in": 13.333,
+      "slide_height_in": 7.5,
+      "fonts": {
+        "latin": "Calibri",
+        "east_asian": "Microsoft YaHei",
+        "fallback": [
+          "Arial",
+          "PingFang SC",
+          "sans-serif"
+        ]
+      },
+      "type_scale_pt": {
+        "title": 32,
+        "subtitle": 20,
+        "section": 36,
+        "body": [
+          20,
+          18,
+          16,
+          14
+        ],
+        "caption": 12,
+        "footer": 10,
+        "floor": 14,
+        "title_floor": 24
+      },
+      "colors": {
+        "primary": "1F3864",
+        "accent": "2E75B6",
+        "text": "262626",
+        "muted": "595959",
+        "background": "FFFFFF",
+        "on_primary": "FFFFFF",
+        "text_contrast_ratio": 15.13
+      },
+      "margins_in": {
+        "left": 0.5,
+        "right": 3.833,
+        "top": 0.45,
+        "bottom": 0.55
+      }
+    },
+    "check_verdict": "PASS",
+    "verify_verdict": "PASS",
+    "previews": [
+      "preview.html",
+      "preview.svg"
+    ]
+  },
+  "metrics": {
+    "source_slides": 7,
+    "output_slides": 8,
+    "split_slides": 1,
+    "check_issues": 0,
+    "check_warnings": 2,
+    "content_items_verified": 24,
+    "content_missing": 0
+  },
+  "sources": [
+    "/tmp/demo/source.pptx"
+  ],
+  "uncertainty": [
+    "no explicit sizes on layout placeholders; default type scale kept (master inheritance still applies at render)"
+  ],
+  "limitations": [
+    "text-fit is estimated (textfit.py), not rendered; final overflow judgement needs the PDF/PNG render check",
+    "chart rebuild covers category charts (column/bar/line/pie); scatter/xy and combo charts are flagged, not silently approximated"
+  ],
+  "change_record": [
+    "body overflow at floor 14pt: split into 2 slides",
+    "body shrunk to 70% (floor respected)",
+    "chart rebuilt native (COLUMN_CLUSTERED (51)) 4.02x3.02in, 1 series, 4 categories",
+    "table rebuilt 4x3 cell-for-cell",
+    "picture letterboxed to 4.02x2.68in (aspect 1.500 preserved)"
+  ]
+}

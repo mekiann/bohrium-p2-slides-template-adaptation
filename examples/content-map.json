@@ -1,0 +1,201 @@
+{
+  "slides": [
+    {
+      "source_slide": 1,
+      "role": "title",
+      "title": "光催化降解有机污染物的机理研究",
+      "subtitle": "张三 · 北京化工大学化学工程学院 · 2026 年 12 月",
+      "body_texts": [],
+      "captions": [],
+      "tables": [],
+      "charts": [],
+      "pictures": 0,
+      "notes_sha256": "bb91601df04b13fb",
+      "notes_chars": 15,
+      "evidence_locator": null,
+      "target_slides": [
+        1
+      ]
+    },
+    {
+      "source_slide": 2,
+      "role": "content",
+      "title": "研究背景与问题",
+      "subtitle": null,
+      "body_texts": [
+        "有机染料废水排放量大、色度高，传统生化法难以彻底矿化",
+        "光催化可在常温常压下产生羟基自由基，降解效率高",
+        "核心问题：可见光响应弱、光生载流子复合快（图 1）",
+        "本研究目标：构建异质结提升电荷分离效率"
+      ],
+      "captions": [],
+      "tables": [],
+      "charts": [],
+      "pictures": 0,
+      "notes_sha256": "0687685c165f635a",
+      "notes_chars": 25,
+      "evidence_locator": null,
+      "target_slides": [
+        2
+      ]
+    },
+    {
+      "source_slide": 3,
+      "role": "content",
+      "title": "实验方法",
+      "subtitle": null,
+      "body_texts": [
+        "催化剂制备：采用水热法合成 BiVO4/g-C3N4 异质结，分别称取前驱体溶于去离子水，180 °C 水热反应 12 h，洗涤干燥后研磨过筛",
+        "表征手段：XRD 确定物相，SEM/TEM 观察形貌，XPS 分析表面元素价态，UV-Vis DRS 测定带隙，PL 与光电流测试载流子分离",
+        "降解实验：50 mg 催化剂分散于 100 mL 10 mg/L 亚甲基蓝溶液，暗吸附 30 min 达平衡后开启 300 W 氙灯（λ > 420 nm）",
+        "取样分析：每 20 min 取样 3 mL，离心后用紫外可见分光光度计在 664 nm 处测吸光度，计算降解率与一级动力学常数",
+        "对照实验：单独 BiVO4、单独 g-C3N4、物理混合样与空白光照四组平行，每组重复三次取平均值并报告标准差",
+        "稳定性测试：循环使用五次，每次回收后洗涤干燥称重，比较降解率变化并复测 XRD 以确认结构稳定性",
+        "自由基捕获：分别加入异丙醇、草酸铵与对苯醌作为羟基自由基、空穴与超氧自由基的捕获剂，判断主要活性物种",
+        "数据处理：动力学拟合采用 ln(C0/C) = kt，报告 R²；显著性检验采用单因素方差分析，p < 0.05 视为显著",
+        "溶液配制：亚甲基蓝母液浓度 100 mg/L，避光保存于棕色瓶，使用前稀释至工作浓度并用标准曲线校准吸光度与浓度的线性关系",
+        "pH 影响：在 pH 3、5、7、9、11 五个条件下重复降解实验，用稀盐酸与氢氧化钠调节，记录初始与终了 pH 以评估适用范围",
+        "离子干扰：分别加入氯离子、硫酸根、碳酸根与腐殖酸，模拟实际废水基质，考察共存物质对降解速率的抑制或促进作用",
+        "矿化程度：除脱色率外同步测定总有机碳 TOC，区分染料发色团破坏与彻底矿化，避免仅凭颜色消失高估处理效果"
+      ],
+      "captions": [],
+      "tables": [],
+      "charts": [],
+      "pictures": 0,
+      "notes_sha256": "ca770eea96fa5abf",
+      "notes_chars": 22,
+      "evidence_locator": null,
+      "target_slides": [
+        3,
+        4
+      ]
+    },
+    {
+      "source_slide": 4,
+      "role": "content",
+      "title": "降解性能结果",
+      "subtitle": null,
+      "body_texts": [
+        "异质结 120 min 降解率达 96.2%，为纯 BiVO4 的 2.3 倍（图 2）",
+        "一级动力学常数 k = 0.0271 min⁻¹，R² = 0.993"
+      ],
+      "captions": [
+        "图 2 不同催化剂对亚甲基蓝的降解率"
+      ],
+      "tables": [],
+      "charts": [
+        {
+          "categories": [
+            "BiVO4",
+            "g-C3N4",
+            "物理混合",
+            "异质结"
+          ],
+          "series": [
+            {
+              "name": "降解率 (%)",
+              "values": [
+                41.5,
+                55.8,
+                63.4,
+                96.2
+              ]
+            }
+          ]
+        }
+      ],
+      "pictures": 0,
+      "notes_sha256": "050b352e7b555b53",
+      "notes_chars": 25,
+      "evidence_locator": null,
+      "target_slides": [
+        5
+      ]
+    },
+    {
+      "source_slide": 5,
+      "role": "content",
+      "title": "表征结果汇总",
+      "subtitle": null,
+      "body_texts": [
+        "带隙由 2.42 eV 收窄至 2.18 eV，可见光吸收增强"
+      ],
+      "captions": [],
+      "tables": [
+        [
+          [
+            "样品",
+            "带隙 (eV)",
+            "比表面积 (m²/g)"
+          ],
+          [
+            "BiVO4",
+            "2.42",
+            "12.6"
+          ],
+          [
+            "g-C3N4",
+            "2.70",
+            "68.3"
+          ],
+          [
+            "异质结",
+            "2.18",
+            "45.9"
+          ]
+        ]
+      ],
+      "charts": [],
+      "pictures": 0,
+      "notes_sha256": "a0bbc69789ad04c8",
+      "notes_chars": 12,
+      "evidence_locator": null,
+      "target_slides": [
+        6
+      ]
+    },
+    {
+      "source_slide": 6,
+      "role": "content",
+      "title": "机理示意",
+      "subtitle": null,
+      "body_texts": [
+        "Z 型异质结保留强氧化还原电位（图 1）"
+      ],
+      "captions": [
+        "图 1 Z 型异质结电荷转移机理示意图"
+      ],
+      "tables": [],
+      "charts": [],
+      "pictures": 1,
+      "notes_sha256": "564949bde8e75c87",
+      "notes_chars": 9,
+      "evidence_locator": null,
+      "target_slides": [
+        7
+      ]
+    },
+    {
+      "source_slide": 7,
+      "role": "content",
+      "title": "结论与展望",
+      "subtitle": null,
+      "body_texts": [
+        "异质结构建显著提升可见光降解效率与稳定性",
+        "主要活性物种为超氧自由基与空穴",
+        "后续：拓展至实际废水体系与连续流反应器验证",
+        "局限：长期运行中催化剂回收损失尚未定量"
+      ],
+      "captions": [],
+      "tables": [],
+      "charts": [],
+      "pictures": 0,
+      "notes_sha256": "67886190189a6430",
+      "notes_chars": 19,
+      "evidence_locator": null,
+      "target_slides": [
+        8
+      ]
+    }
+  ]
+}
