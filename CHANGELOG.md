@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 — 2026-12-12
+
+- `assemble_result.py`: status `complete` now also requires a rendered
+  PDF in the output dir (matches SKILL Step 7); otherwise `partial`
+  with the missing render named in uncertainty.
+- SKILL Step 5 adds the pdftoppm PNG step.
+
 ## 1.0 — 2026-12-11
 
 Initial release for Bohrium Period 2, Academic Presentations track
