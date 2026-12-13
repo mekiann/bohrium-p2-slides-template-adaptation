@@ -49,11 +49,13 @@ def main() -> int:
                               ("verify-report", verify)) if v is None]
     failed = [n for n, v in (("check", check), ("verify", verify))
               if v and v.get("verdict") == "FAIL"]
-    status = "complete" if not missing and not failed else "partial"
-
     outputs = sorted(f for f in os.listdir(args.out_dir)
                      if os.path.isfile(os.path.join(args.out_dir, f))) \
         if os.path.isdir(args.out_dir) else []
+    rendered = any(f.endswith(".pdf") for f in outputs)
+    # SKILL.md Step 7: complete only if check+verify PASS and render done.
+    status = ("complete" if not missing and not failed and rendered
+              else "partial")
     evidence_map = []
     if cmap:
         for s in cmap["slides"]:
@@ -95,7 +97,10 @@ def main() -> int:
                    else [],
         "uncertainty": (adapt.get("assumptions", []) if adapt else []) +
                        [f"missing artefact: {m}" for m in missing] +
-                       [f"{f} check FAILED; see its report" for f in failed],
+                       [f"{f} check FAILED; see its report" for f in failed] +
+                       ([] if rendered else
+                        ["no rendered PDF in output dir: render check "
+                         "not evidenced (Step 5)"]),
         "limitations": [
             "text-fit is estimated (textfit.py), not rendered; final "
             "overflow judgement needs the PDF/PNG render check",
