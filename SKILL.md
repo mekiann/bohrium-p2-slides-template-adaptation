@@ -5,7 +5,7 @@ description: Migrate an academic presentation onto a target template for real �
 
 # Presentation Template & Layout Adaptation — migrate, don't recolour
 
-**Version 1.0** (2026-12-11). The failure this skill exists to prevent:
+**Version 1.0.1** (2026-12-12). The failure this skill exists to prevent:
 pasting old slides into a new template so only the cover looks
 migrated — master/layout inheritance fake, text crushed below
 readable size to fit, charts stretched, figure numbers orphaned,
@@ -167,6 +167,7 @@ as renders.
 
 ```bash
 libreoffice --headless --convert-to pdf --outdir /app/output /app/output/adapted.pptx
+pdftoppm -png -r 110 /app/output/adapted.pdf /app/output/render-slide  # if available
 ```
 
 Verify: page count matches, no font substitution visibly reflowing
